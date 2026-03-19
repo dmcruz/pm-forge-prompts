@@ -1,0 +1,66 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+
+# Build outputs (if any)
+dist/
+build/
+out/
+
+# Node modules (if adding automation)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (if adding scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+
+# Backup files
+*.bak
+*.backup
+
+# Personal notes (not for version control)
+NOTES.md
+TODO.md
+.notes/
+
+# Test outputs
+test-output/
+coverage/
